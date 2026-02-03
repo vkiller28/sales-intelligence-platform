@@ -1,3 +1,6 @@
+# 📊 Retail Sales Analytics Dashboard
+
+An interactive sales intelligence platform built with Streamlit for real-time analytics, forecasting, and customer segmentation.
 
 ## 🚀 Quick Start
 
@@ -68,6 +71,12 @@ To connect your own data:
 | **Sales Analysis** | ![Sales Analysis Dashboard](screenshots/sales_analysis.png) |
 | **Forecasting** | ![Forecasting Dashboard](screenshots/forecasting.png) |
 
+## 💼 Business Value
+
+- Enables data-driven sales decisions  
+- Identifies high-value customer segments  
+- Helps forecast future revenue trends  
+- Supports strategic planning
 
 
 ## 📝 License
